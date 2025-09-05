@@ -7,11 +7,13 @@ package murach.business.email;
 
 import java.io.*;
 import jakarta.servlet.*;
+import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.*;
 
 import murach.business.User;
 //import murach.data.UserDB;
 
+@WebServlet("/emailList")
 public class EmailListServlet extends HttpServlet  {
 
     @Override
@@ -61,4 +63,3 @@ public class EmailListServlet extends HttpServlet  {
         doPost(request, response);
     }    
 }
-

@@ -1,4 +1,7 @@
 <!doctype html>
+
+
+
 <html>
 <head>
     <meta charset="utf-8">
@@ -8,6 +11,7 @@
 
 <body>
     <h1>Thanks for doing our survey</h1>
+    <h2>You are using do Post method</h2>
 
     <p>Here is the information that you entered:</p>
 
